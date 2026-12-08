@@ -5,6 +5,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Fixed
+- Setup selects the closest supported alert duration when the stored value falls between choices or outside their range.
+
 ## [0.6.0] - 2026-12-07
 
 A redesigned, smaller scorebug.

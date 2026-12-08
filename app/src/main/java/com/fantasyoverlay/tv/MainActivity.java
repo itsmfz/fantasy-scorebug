@@ -241,7 +241,8 @@ public class MainActivity extends Activity {
         form.choice(R.string.label_width, formatted(WIDTHS, R.string.format_percent),
                 indexOf(WIDTHS, settings.widthPercent()), i -> settings.setWidthPercent(WIDTHS[i]));
         form.choice(R.string.label_duration, plural(DURATIONS, R.plurals.format_seconds),
-                indexOf(DURATIONS, settings.alertSeconds()), i -> settings.setAlertSeconds(DURATIONS[i]));
+                AlertDuration.nearestIndex(DURATIONS, settings.alertSeconds()),
+                i -> settings.setAlertSeconds(DURATIONS[i]));
         AppSettings.Animation[] animations = AppSettings.Animation.values();
         form.choice(R.string.label_animation,
                 labels(R.string.animation_off, R.string.animation_reduced, R.string.animation_normal),
