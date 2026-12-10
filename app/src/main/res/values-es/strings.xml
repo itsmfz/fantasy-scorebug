@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+
+<string name="app_name">Fantasy Scorebug</string>
+
+<string name="remote_service_label">Atajos remotos de Fantasy Scorebug</string>
+
+<string name="remote_service_description">Observa los botones del control remoto que asignes para que puedan ocultar el scorebug o contraer su lista de titulares. No se leen ni se guardan otras teclas.</string>
+
+<!-- Setup screen -->
+
+<string name="setup_title">FANTASY SCOREBUG · %1$s</string>
+
+<string name="setup_tagline">Tu enfrentamiento de Sleeper, en vivo sobre lo que sea que estés viendo.</string>
+
+<string name="section_league">1 · TU LIGA</string>
+
+<string name="section_scoreboard">2 · MARCADOR</string>
+
+<string name="section_look">3 · APARIENCIA</string>
+
+<string name="section_alerts">4 · ALERTAS</string>
+
+<string name="section_remote">5 · ATAJOS REMOTOS</string>
+
+<string name="label_username">Nombre de usuario de Sleeper</string>
+
+<string name="hint_username">ej., tu_nombre_de_sleeper</string>
+
+<string name="demo_hint">¿No tienes una cuenta de Sleeper a la mano? Escribe demo para probarla con una liga de ejemplo.</string>
+
+<string name="label_season">Temporada (déjala en blanco para la actual)</string>
+
+<string name="hint_season">ej., 2026</string>
+
+<string name="label_league">Liga</string>
+
+<string name="button_find_leagues">BUSCAR MIS LIGAS</string>
+
+<string name="league_none">Todavía no has seleccionado una liga</string>
+
+<string name="status_finding_leagues">Buscando ligas de %1$s…</string>
+
+<plurals name="status_leagues_found">
+
+<item quantity="one">Se encontró %1$d liga. Ya está seleccionada; presiona INICIAR / APLICAR.</item>
+
+<item quantity="other">Se encontraron %1$d ligas. Elige una y luego presiona INICIAR / APLICAR.</item>
+
+</plurals>
+
+<string name="status_no_leagues">No se encontraron ligas de %1$s para %2$s.</string>
+
+<string name="status_lookup_failed">No se pudo conectar con Sleeper: %1$s</string>
+
+<string name="status_need_username">Primero escribe tu nombre de usuario de Sleeper.</string>
+
+<string name="status_league_selected">Liga establecida: %1$s</string>
+
+<string name="status_configured_by_intent">Ajustes aplicados desde el comando de inicio.</string>
+
+<string name="button_start">INICIAR / APLICAR MARCADOR</string>
+
+<string name="button_stop">DETENER MARCADOR</string>
+
+<string name="button_toggle_overlay">OCULTAR / MOSTRAR SCOREBUG</string>
+
+<string name="button_toggle_starters">CONTRAER / EXPANDIR TITULARES</string>
+
+<string name="status_started">Iniciado. Presiona Inicio y abre %1$s.</string>
+
+<string name="status_stopped">Marcador detenido.</string>
+
+<string name="status_need_league">Primero elige una liga (paso 1).</string>
+
+<string name="label_position">Posición</string>
+
+<string name="label_width">Tamaño del scorebug</string>
+
+<string name="label_duration">Duración de la alerta</string>
+
+<string name="label_animation">Animación</string>
+
+<string name="label_play_alerts">Alertas de jugadas de ESPN</string>
+
+<string name="label_threshold">Cambio mínimo de puntos de un jugador</string>
+
+<string name="label_yards">Distancia mínima de una jugada grande</string>
+
+<string name="button_preview_touchdown">VISTA PREVIA DE ALERTA DE TOUCHDOWN</string>
+
+<string name="button_preview_big_play">VISTA PREVIA DE ALERTA DE JUGADA GRANDE</string>
+
+<string name="button_preview_points">VISTA PREVIA DE ALERTA DE PUNTOS</string>
+
+<string name="status_preview">Vista previa en pantalla. No se generó ningún evento en vivo.</string>
+
+<string name="button_enable_remote">ABRIR AJUSTES DE ACCESIBILIDAD</string>
+
+<string name="button_assign_hide">ASIGNAR UN BOTÓN: OCULTAR / MOSTRAR</string>
+
+<string name="button_assign_starters">ASIGNAR UN BOTÓN: CONTRAER / EXPANDIR</string>
+
+<string name="button_clear_shortcuts">BORRAR ATAJOS REMOTOS</string>
+
+<string name="status_press_button">Ahora presiona el botón del control remoto que quieras usar (en 30 segundos). Los atajos remotos deben estar activados en los ajustes de Accesibilidad.</string>
+
+<string name="status_shortcuts_cleared">Atajos remotos borrados.</string>
+
+<string name="remote_hint">Consejo: los botones como las teclas de atajo de aplicaciones funcionan mejor. Atrás, Inicio y la cruceta nunca se capturan.</string>
+
+<string name="footer_note">Los cambios se aplican cuando presionas INICIAR / APLICAR. Las alertas de jugadores vienen de los cambios de puntos en Sleeper. Las alertas de jugadas usan la narración jugada por jugada de ESPN y solo se activan cuando se puede identificar a un titular con confianza. Fantasy Scorebug no está afiliado a Sleeper, ESPN ni a la NFL.</string>
+
+<string name="permission_ok">Permiso de superposición activado.</string>
+
+<string name="permission_missing">El permiso de superposición está desactivado. Consulta la sección \"Allow the overlay\" del README.</string>
+
+<!-- Choice labels -->
+
+<string name="corner_top_left">Arriba a la izquierda</string>
+<string name="corner_top_right">Arriba a la derecha</string>
+<string name="corner_bottom_left">Abajo a la izquierda</string>
+<string name="corner_bottom_right">Abajo a la derecha</string>
+<string name="animation_off">Desactivada</string>
+<string name="animation_reduced">Reducida</string>
+<string name="animation_normal">Normal</string>
+<string name="choice_on">Activado</string>
+<string name="choice_off">Desactivado</string>
+<string name="format_percent">%1$d%%</string>
+<plurals name="format_seconds">
+<item quantity="one">%1$d segundo</item>
+<item quantity="other">%1$d segundos</item>
+</plurals>
+<string name="format_points">%1$.1f puntos</string>
+<plurals name="format_yards">
+<item quantity="one">%1$d yarda</item>
+<item quantity="other">%1$d yardas</item>
+</plurals>
+
+<!-- Overlay -->
+
+<string name="overlay_connecting">CONECTANDO</string>
+<string name="overlay_week">SEM %1$d</string>
+<string name="overlay_offline">SIN CONEXIÓN</string>
+
+<string name="overlay_not_configured">ABRE LA APP PARA CONFIGURAR</string>
+
+<string name="overlay_bye">ADIÓS</string>
+
+<string name="overlay_no_position">–</string>
+
+<string name="overlay_empty_slot">Espacio vacío</string>
+
+<string name="notification_text">Marcador de fantasy activo</string>
+
+<!-- Alerts -->
+
+<string name="alert_points">PUNTOS</string>
+<string name="alert_big_reception">RECEPCIÓN GRANDE</string>
+<string name="alert_big_run">CARRERA GRANDE</string>
+<string name="alert_touchdown">TOUCHDOWN</string>
+<string name="alert_points_delta">+%1$.2f</string>
+<string name="alert_points_total">%1$.2f en total</string>
+<string name="alert_yards_value">%1$d YD</string>
+<string name="alert_yards_detail">jugada de %1$d yardas</string>
+<string name="alert_scoring_play">Jugada de anotación</string>
+<string name="alert_sample_player">Jugador de ejemplo</string>
+
+<string name="alert_preview_detail">Vista previa · no es un evento en vivo</string>
+
+<!-- Remote shortcut toasts -->
+
+<string name="toast_choose_other_button">Elige otro botón. Atrás, Inicio y la cruceta no se pueden asignar.</string>
+
+<string name="toast_already_assigned">Ese botón ya está asignado al otro atajo.</string>
+
+<string name="toast_shortcut_saved">Atajo guardado: %1$s</string>
+
+</resources>
